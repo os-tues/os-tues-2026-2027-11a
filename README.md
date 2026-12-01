@@ -19,7 +19,6 @@
 
 - [Тема 0: Структура на курса по операционни системи.](./theory/00-course-structure)
 - [Тема 1: Преговор: представяне на данни и хардуер.](./theory/01-review-data-representation-and-hardware)
-- [Тема 2: Въведение в операционните системи.](./theory/02-os-introduction)
 <!-- - [Тема 1: Структура на компютърните системи.](./theory/01-computer-systems-structure) -->
 <!-- - [Тема 2: Компютърни системи. (продължение)](./theory/02-computer-systems-continuation) -->
 <!-- - [Тема 3: Въведение в операционните системи.](./theory/03-operating-systems-introduction) -->
