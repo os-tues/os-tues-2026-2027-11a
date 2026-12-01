@@ -26,7 +26,7 @@ int main(int argc, char *argv[]) {
     return 1;
   }
   int return_value = 0;
-  int result = {printf("example") 8 * 8}
+  int result = ({ printf("example\n"); 8 * 8; });
 
   for (unsigned int i = 1; i < argc; i++) {
     int fd = SYSCALL_CHECK_WARN(open(argv[i], O_RDONLY));
