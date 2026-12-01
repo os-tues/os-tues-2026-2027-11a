@@ -18,6 +18,8 @@
 ### Теория
 
 - [Тема 0: Структура на курса по операционни системи.](./theory/00-course-structure)
+- [Тема 1: Преговор: представяне на данни и хардуер.](./theory/01-review-data-representation-and-hardware)
+- [Тема 2: Въведение в операционните системи.](./theory/02-os-introduction)
 <!-- - [Тема 1: Структура на компютърните системи.](./theory/01-computer-systems-structure) -->
 <!-- - [Тема 2: Компютърни системи. (продължение)](./theory/02-computer-systems-continuation) -->
 <!-- - [Тема 3: Въведение в операционните системи.](./theory/03-operating-systems-introduction) -->
@@ -29,6 +31,10 @@
   <!-- - [Тема 7: Сокети и мрежова комуникация.](./theory/07-sockets/) -->
 
 ### Практика
+
+- [Тема 1: Въведение в асемблер. (x86-64, NASM)](./practice/01-asm-introduction/)
+  - [Код от часовете.](./practice/01-asm/)
+- [Тема 2: Работа с файлове. (open, close, read, write)](./practice/02-file-descriptors/)
 
 <!-- - [Тема 1: Работа с файлове. (open, close, read, write, lseek)](./practice/01-file-descriptors/)
 - [Тема 2: Работа с процеси. (pipe, exec, wait, kill)](./practice/02-processes/) -->

@@ -3,6 +3,8 @@
 
 # Un-ignore thought lectures directories
 !/01-asm-introduction
+!/01-asm
+!/02-file-descriptors
 
 # Un-ignore this .gitignore file
 !/.gitignore
