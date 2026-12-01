@@ -33,7 +33,6 @@
 ### Практика
 
 - [Тема 1: Въведение в асемблер. (x86-64, NASM)](./practice/01-asm-introduction/)
-  - [Код от часовете.](./practice/01-asm/)
 - [Тема 2: Работа с файлове. (open, close, read, write)](./practice/02-file-descriptors/)
 
 <!-- - [Тема 1: Работа с файлове. (open, close, read, write, lseek)](./practice/01-file-descriptors/)
